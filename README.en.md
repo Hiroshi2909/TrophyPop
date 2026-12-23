@@ -281,12 +281,15 @@ To look at the app without configuring anything, `TrophyPop.exe --demo` opens th
 
 - **No automated tests yet.** Verification is manual, through the `--teste`, `--demo` and `--snapshot` modes. The rarity rule, the account merge and the tracker's achievement diff are the first candidates for unit tests.
 - **Unsigned executable.** The `.exe` is not code-signed, so Windows SmartScreen may show a warning on first run. If you would rather not run an unsigned binary, build it from source as described under [Building](#building).
-- **No license chosen.** There is no `LICENSE` file yet. Until there is one, the code can be read here but default copyright applies.
 - **Release-only pipeline.** The workflow builds and publishes when a tag is created; there is no build on every push.
 - **Portuguese-only interface.** The trophy name language can be changed; the app's own text cannot.
 - **Primary monitor only.** The pop-up and the captures use the primary monitor.
 - **Exclusive fullscreen.** The pop-up does not show over games in that mode; use borderless fullscreen.
 - **Screenshots in this README.** They are from v2. In v3 each trophy grade got its own cup shape.
+
+## License
+
+The code is released under the [MIT](LICENSE) license.
 
 ---
 

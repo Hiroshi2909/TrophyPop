@@ -279,12 +279,15 @@ Para olhar o app sem configurar nada, `TrophyPop.exe --demo` abre a Lista de tro
 
 - **Sem testes automatizados ainda.** A verificação é manual, com os modos `--teste`, `--demo` e `--snapshot`. A regra de raridade, a junção de contas e a comparação de conquistas do tracker são os primeiros candidatos a teste de unidade.
 - **Executável não assinado.** O `.exe` não tem assinatura digital, por isso o Windows SmartScreen pode mostrar um aviso na primeira execução. Quem preferir não rodar um binário sem assinatura pode compilar a partir do código, como descrito em [Compilar](#compilar).
-- **Sem licença definida.** Ainda não há arquivo `LICENSE`. Até haver, o código pode ser lido aqui, mas valem os direitos autorais padrão.
 - **Esteira só de release.** O workflow compila e publica quando uma tag é criada; não há build a cada push.
 - **Interface só em português.** O idioma dos nomes dos troféus pode ser trocado, mas os textos do app não.
 - **Só o monitor principal.** O pop-up e as capturas usam o monitor principal.
 - **Tela cheia exclusiva.** O pop-up não aparece por cima de jogos nesse modo; use tela cheia sem bordas.
 - **Capturas de tela deste README.** São da v2. Na v3, cada tipo de troféu ganhou um formato próprio de taça.
+
+## Licença
+
+O código está sob a licença [MIT](LICENSE).
 
 ---
 
